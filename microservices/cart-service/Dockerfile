@@ -19,5 +19,5 @@ RUN composer install --no-interaction --prefer-dist --optimize-autoloader
 
 EXPOSE 3001
 
-# Jalankan migration dulu, baru nyalakan server.
-CMD ["sh", "-c", "php artisan migrate --force && php artisan serve --host=0.0.0.0 --port=3001"]
+# Jalankan migration dulu, lalu server PHP langsung mewarisi environment Docker.
+CMD ["sh", "-c", "php artisan migrate --force && cd public && php -S 0.0.0.0:3001 ../vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php"]

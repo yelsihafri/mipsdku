@@ -72,6 +72,23 @@ services:
       timeout: 5s
     networks:
       - microservices-network
+
+  gateway:
+    build: ./gateway
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: 8080
+      PRODUCT_URL: http://product-service:3000
+      CART_URL: http://cart-service:3001
+      REVIEW_URL: http://review-service:3002
+    depends_on:
+      - product-service
+      - cart-service
+      - review-service
+    networks:
+      - microservices-network
+
   cart-service:
     build: ./cart-service
     ports:

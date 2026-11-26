@@ -27,12 +27,10 @@ Sistem terdiri dari beberapa layanan:
 |---|---|---:|
 
 | Product Service | Node.js dan MySQL | 3000 |
-
 | Cart Service | Laravel dan PostgreSQL | 3001 |
-
 | Review Service | Flask dan MongoDB | 3002 |
-
 | Order Service | Laravel dan MySQL | 3003 |
+| API Gateway | Express dan Node.js | 8080 |
 
 
 
@@ -104,7 +102,7 @@ Gambaran komunikasi:
 ```text
 
 microservices/
-
+├── gateway/
 ├── cart-service/
 
 ├── ecommerce-ui/
@@ -198,6 +196,11 @@ docker compose ps
 
 
 Pastikan container service berjalan dengan baik.
+
+API Gateway tersedia di `http://localhost:8080` dan meneruskan endpoint
+`/products`, `/carts`, serta `/reviews` ke service terkait. Halaman katalog
+mengambil produk beserta rating melalui `GET /catalog`. Frontend React
+menggunakan gateway ini sebagai satu-satunya alamat API.
 
 
 

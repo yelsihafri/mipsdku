@@ -15,19 +15,40 @@ INSERT INTO products (name, description, price, stock, image) VALUES
     'Keyboard mekanikal switch blue',
     500000,
     25,
-    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADU1EQVR42mNkYPhfDwAChWGA60e6kgAAAABJRU5BrkJggg=='
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/Yp0AAAAASUVORK5CYII='
 ),
 (
     'Mouse Wireless',
     'Mouse wireless dengan sensor optical',
     350000,
     10,
-    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADU1EQVR42mNkYPhfDwAChWGA60e6kgAAAABJRU5BrkJggg=='
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/Yp0AAAAASUVORK5CYII='
 ),
 (
     'Headset Gaming',
     'Headset gaming dengan kualitas audio terbaik',
     800000,
     15,
-    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADU1EQVR42mNkYPhfDwAChWGA60e6kgAAAABJRU5BrkJggg=='
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/Yp0AAAAASUVORK5CYII='
+),
+(
+    'Speaker Bluetooth',
+    'Speaker bluetooth portabel dengan suara jernih dan baterai tahan lama',
+    450000,
+    18,
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/Yp0AAAAASUVORK5CYII='
+),
+(
+    'Webcam HD',
+    'Webcam Full HD untuk meeting dan streaming dengan gambar tajam',
+    650000,
+    12,
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/Yp0AAAAASUVORK5CYII='
+),
+(
+    'Stand Laptop Aluminum',
+    'Stand laptop aluminium yang kokoh dan nyaman untuk meja kerja',
+    275000,
+    30,
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/Yp0AAAAASUVORK5CYII='
 );

@@ -131,38 +131,31 @@ a {
   font-size: 12px;
 }
 
-.user {
+.navbar .user {
   display: flex;
   align-items: center;
-  gap: 8px;
-  color: var(--muted);
-  font-size: 11px;
-}
-
-.user-avatar {
-  display: grid;
-  width: 34px;
-  height: 34px;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--soft-green);
-  color: var(--forest);
+  gap: 0.75rem;
+  color: var(--ink);
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
-.user-caption {
-  display: block;
-}
-
-.user select {
-  max-width: 80px;
-  border: 0;
-  background: transparent;
+.navbar .user button,
+.nav-login {
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
   color: var(--ink);
   cursor: pointer;
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navbar .user button:hover,
+.nav-login:hover {
+  background: var(--soft-green);
 }
 
 .hero {
@@ -745,6 +738,69 @@ a {
   font-size: 12px;
 }
 
+.checkout-button {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.checkout-button:disabled,
+.checkout-auth .button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+  transform: none;
+}
+
+.checkout-account {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.checkout-account button,
+.auth-mode-toggle,
+.checkout-close {
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: #647a59;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.checkout-auth {
+  max-width: 470px;
+  margin: 22px auto 0;
+  padding: 24px;
+}
+
+.checkout-auth-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.checkout-auth-heading h2 {
+  margin: 8px 0 2px;
+  font-family: Manrope, sans-serif;
+  font-size: 21px;
+  letter-spacing: -0.7px;
+}
+
+.checkout-close {
+  color: var(--muted);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.auth-mode-toggle {
+  justify-self: start;
+  padding: 0;
+}
+
 .summary-note {
   margin: 15px 0 0;
   color: var(--muted);
@@ -883,6 +939,22 @@ a {
   border: 1px solid #efd0c9;
   background: #fff3ef;
   color: #984b3c;
+}
+
+.alert-info {
+  border: 1px solid #c7d2fe;
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+button.danger {
+  background: #b91c1c;
+  border-color: #b91c1c;
+  color: white;
+}
+
+button.danger:hover {
+  background: #991b1b;
 }
 
 .alert-success {

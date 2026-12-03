@@ -11,6 +11,18 @@ const PRODUCT_IMAGES = [
     match: /headset|headphone/i,
     src: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=85',
   },
+  {
+    match: /speaker|bluetooth/i,
+    src: 'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1000&q=85',
+  },
+  {
+    match: /webcam|kamera/i,
+    src: 'https://images.unsplash.com/photo-1587826080692-f439cd0b70da?auto=format&fit=crop&w=1000&q=85',
+  },
+  {
+    match: /stand laptop|laptop stand/i,
+    src: 'https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=1000&q=85',
+  },
 ]
 
 export default function ProductImage({ product, className = '' }) {

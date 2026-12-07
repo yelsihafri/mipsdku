@@ -46,7 +46,7 @@ INSERT INTO products (name, description, price, stock, image) VALUES
     'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/Yp0AAAAASUVORK5CYII='
 ),
 (
-    'Stand Laptop Aluminum',
+    'Stand Laptop Aluminium',
     'Stand laptop aluminium yang kokoh dan nyaman untuk meja kerja',
     275000,
     30,

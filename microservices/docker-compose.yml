@@ -94,6 +94,7 @@ services:
       DB_DATABASE: ${CART_DB_DATABASE}
       DB_USERNAME: ${CART_DB_USERNAME}
       DB_PASSWORD: ${CART_DB_PASSWORD}
+      PRODUCT_SERVICE_URL: http://product-service:3000
       LOG_CHANNEL: stderr
     depends_on:
       cart-db:

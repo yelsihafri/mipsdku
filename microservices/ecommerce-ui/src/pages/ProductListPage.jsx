@@ -32,15 +32,23 @@ export default function ProductListPage() {
                     <span className="eyebrow">DIPILIH UNTUKMU</span>
                     <h2>Temukan yang kamu suka<span>.</span></h2>
                 </div>
-                <span className="collection-note">{data?.length ?? 0} produk pilihan</span>
+                <span className="collection-note">{data?.products?.length ?? 0} produk pilihan</span>
             </div>
             <AsyncView loading={loading} error={error} onRetry={reload}>
                 {data && (
-                    <div className="grid">
-                        {data.map((product) => (
-                            <ProductCard key={product.id} product={product} />
-                        ))}
-                    </div>
+                    <>
+                        {data.meta?.stale && (
+                            <p className="alert alert-info">
+                                Daftar produk ditampilkan dari data terakhir yang tersimpan. Stok dan harga mungkin
+                                belum yang terbaru.
+                            </p>
+                        )}
+                        <div className="grid">
+                            {data.products.map((product) => (
+                                <ProductCard key={product.id} product={product} />
+                            ))}
+                        </div>
+                    </>
                 )}
             </AsyncView>
         </section>
